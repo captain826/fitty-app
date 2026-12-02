@@ -1,0 +1,19 @@
+# Fitty: Health & Fitness
+
+> Fitty brings your training, nutrition and body progress together in one place, in English and Arabic. iPhone app by Ahmed Abdelaal, in English and Arabic (فيتي: اللياقة والتغذية). App Store: https://apps.apple.com/sa/app/id6772821629
+
+People in the Gulf who want their training plan, workouts, meals, water, weight and measurements in one app, with a Today view for the day and a weekly check-in.
+
+## Pages
+- [Fitty: Health & Fitness (English)](https://captain826.github.io/fitty-app/): what it does, who it is for, FAQ
+- [فيتي: اللياقة والتغذية (العربية)](https://captain826.github.io/fitty-app/ar/): نفس المحتوى بالعربية
+- [Support](https://captain826.github.io/fitty-app/support.html)
+- [Privacy Policy](https://captain826.github.io/fitty-app/privacy.html)
+- [Terms of Use](https://captain826.github.io/fitty-app/terms.html)
+
+## FAQ
+- What can I do in Fitty? Explore the exercise library, follow your training plan and log workouts. Record meals and water, track weight and measurements, and review what you have logged over time. The Today view brings your day together, and weekly check-ins help you reflect on your routine.
+- Where is Fitty available? On the App Store in Saudi Arabia, the United Arab Emirates, Kuwait, Qatar, Bahrain and Oman.
+- Does Fitty work in Arabic? Yes. Fitty works in Arabic and English, where its Arabic name is «فيتي».
+- Is Fitty medical advice? No. Fitty supports fitness planning and tracking. It does not provide medical advice.
+- Is there a subscription? Fitty is a paid download. Fitty Pro is an optional in-app subscription.
